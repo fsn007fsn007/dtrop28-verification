@@ -2,7 +2,7 @@
 
 This repository holds the verification files for the paper
 
-> Fahad Alasmari, *Exact Min-Plus Automaton Dimension for [7]-Roman Domination on Spine-and-Arm Trees: dtrop(7) = 28* (2026). DOI: [10.5281/zenodo.25825418](https://doi.org/10.5281/zenodo.25825418) (reserved; the Zenodo record goes live when the paper is published)
+> Fahad Alasmari, *Exact Min-Plus Automaton Dimension for [7]-Roman Domination on Spine-and-Arm Trees: dtrop(7) = 28* (2026). DOI: [10.5281/zenodo.25825418](https://doi.org/10.5281/zenodo.25825418)
 
 ## Contents
 | Path | What it is |
