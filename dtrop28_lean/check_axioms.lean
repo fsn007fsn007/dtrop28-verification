@@ -1,0 +1,79 @@
+import DTrop28
+
+-- Reproducible axiom audit script for all 72 public theorems in DTrop28
+-- (16 additional private helper theorems — 9 in ArmPeriodicity, 7 in ColumnReduction —
+--  bring the total to 88 theorem declarations; private helpers are checked transitively).
+-- Run from dtrop28_lean/ via: lake env lean check_axioms.lean
+
+#print axioms DTrop28.ArmPeriodicity.stepArmDP_shift
+#print axioms DTrop28.ArmPeriodicity.armDP_5_eq_2_add_8
+#print axioms DTrop28.ArmPeriodicity.armDP_period3
+#print axioms DTrop28.ArmPeriodicity.armCost_period3
+#print axioms DTrop28.ArmPeriodicity.arm_periodicity_unconditional
+#print axioms DTrop28.ArmPeriodicity.armCost_zero_eq_one
+#print axioms DTrop28.ColumnReduction.supplyMin_mono
+#print axioms DTrop28.ColumnReduction.phi_one_eq_phi_four
+#print axioms DTrop28.ColumnReduction.kind0_h_mono
+#print axioms DTrop28.ColumnReduction.kind0_h_mono_le8
+#print axioms DTrop28.ColumnReduction.kind0_sum_ge
+#print axioms DTrop28.ColumnReduction.p_saturation_ge_25
+#print axioms DTrop28.ColumnReduction.q_saturation_ge_25
+#print axioms DTrop28.Data28.cert28_margins_pos
+#print axioms DTrop28.Data28.init28_size
+#print axioms DTrop28.Data28.fin28_size
+#print axioms DTrop28.Data28.base12_size
+#print axioms DTrop28.Data28.nmat28_shape
+#print axioms DTrop28.Data28.cert28_shape
+#print axioms DTrop28.LowerBound28.cert28_margins_pos_hom
+#print axioms DTrop28.LowerBound28.d_trop_7_ge_28_general
+#print axioms DTrop28.LowerBound28.d_trop_7_ge_28_Int
+#print axioms DTrop28.MainTheorem.cert28_nonempty
+#print axioms DTrop28.MainTheorem.d_trop_7_eq_28_general
+#print axioms DTrop28.MainTheorem.d_trop_7_eq_28_Int
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.add_zero
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.add_right_neg
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.add_left_comm
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.add_le_add_right
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.add_le_add
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.le_of_add_le_add_left
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.add_le_add_left_iff
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.not_lt_of_le
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.le_of_lt
+#print axioms DTrop28.MinPlus.LinearOrderedAddCommGroup.lt_irrefl
+#print axioms DTrop28.MinPlus.WithTop.le_refl
+#print axioms DTrop28.MinPlus.WithTop.le_trans
+#print axioms DTrop28.MinPlus.WithTop.le_antisymm
+#print axioms DTrop28.MinPlus.WithTop.le_total
+#print axioms DTrop28.MinPlus.WithTop.le_top
+#print axioms DTrop28.MinPlus.WithTop.min_le_left
+#print axioms DTrop28.MinPlus.WithTop.min_le_right
+#print axioms DTrop28.MinPlus.WithTop.le_min
+#print axioms DTrop28.MinPlus.WithTop.min_eq_left_or_right
+#print axioms DTrop28.MinPlus.WithTop.min_eq_left
+#print axioms DTrop28.MinPlus.WithTop.min_eq_right
+#print axioms DTrop28.MinPlus.WithTop.min_comm
+#print axioms DTrop28.MinPlus.WithTop.min_assoc
+#print axioms DTrop28.MinPlus.WithTop.add_assoc
+#print axioms DTrop28.MinPlus.WithTop.add_comm
+#print axioms DTrop28.MinPlus.WithTop.top_add
+#print axioms DTrop28.MinPlus.WithTop.add_top
+#print axioms DTrop28.MinPlus.WithTop.add_le_add_left
+#print axioms DTrop28.MinPlus.WithTop.add_le_add_right
+#print axioms DTrop28.MinPlus.WithTop.add_le_add
+#print axioms DTrop28.MinPlus.WithTop.add_min
+#print axioms DTrop28.MinPlus.WithTop.min_add
+#print axioms DTrop28.MinPlus.WithTop.finMin_le
+#print axioms DTrop28.MinPlus.WithTop.le_finMin
+#print axioms DTrop28.MinPlus.WithTop.finMin_attained
+#print axioms DTrop28.MinPlus.WithTop.finMin_add_left
+#print axioms DTrop28.MinPlus.WithTop.finMin_add_right
+#print axioms DTrop28.MinPlus.WithTop.finMin_comm
+#print axioms DTrop28.MinPlus.WithTop.coe_of_add_eq_coe
+#print axioms DTrop28.MinPlus.MinPlusAutomaton.runVec_append
+#print axioms DTrop28.MinPlus.MinPlusAutomaton.dot_runVec_eq_runBack
+#print axioms DTrop28.MinPlus.MinPlusAutomaton.eval_append
+#print axioms DTrop28.MinPlus.card_le_of_injective
+#print axioms DTrop28.MinPlus.fooling_set_lower_bound
+#print axioms DTrop28.UpperBound28.FiniteClosureCert.run_mem
+#print axioms DTrop28.UpperBound28.FiniteClosureCert.eval_mem
+#print axioms DTrop28.UpperBound28.bfs_closure_implies_exact_eval

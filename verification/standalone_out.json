@@ -1,0 +1,50 @@
+{
+  "status": "ALL_PASS",
+  "runtime_s": 7.812,
+  "part1_arm_periodicity": {
+    "v5_eq_v2_plus_8_all_81": true,
+    "l1_vs_l4_state_diffs": 35,
+    "curve_checks": 2160,
+    "curve_mismatches": 0,
+    "x0_vs_x1_diffs": 0
+  },
+  "eexc_first_principles": {
+    "eexc_mismatches_L1": 0,
+    "eexc_mismatches_L4": 0,
+    "eexc_total_entries": 10800
+  },
+  "realizable_need_pq_exchange_checks": 1650,
+  "mixed_arm_exchange_checks": 8960,
+  "joint_pq_shift_checks": 7200,
+  "dp30_admissibility_checks": 3150,
+  "lean_eq_c_data": true,
+  "canonical_init_fin_nmat_sha256_python_default_json": "55afc280304b904952555f68fb0b278c95acb14378782ab778c8a542b806b133",
+  "full_tables_compact_json_sha256": "818319f0274da7de243c71977438e85cd38774227f9cd1cb000636bff2f685ec",
+  "empty_word_paired_min": 0,
+  "empty_word_paired_range": [
+    0,
+    7
+  ],
+  "brute_force_checks": 21,
+  "single_arm_checks": 1463,
+  "multi_arm_checks": 506,
+  "extreme_long_and_joint_checks": 17,
+  "cert28_entries_verified": 784,
+  "cert28_vertex_count_range": [
+    3,
+    105
+  ],
+  "cert28_gamma_range": [
+    8,
+    355
+  ],
+  "cert28_margin_histogram": {
+    "1": 199,
+    "2": 85,
+    "3": 39,
+    "4": 36,
+    "5": 14,
+    "6": 2,
+    "7": 3
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "dp_vs_bruteforce": "269 trees (<=7 vertices), mismatches 0",
+ "dp_root_independence_mismatches_200": 0,
+ "cert_entries_checked": 784,
+ "cert_mismatches": [],
+ "cert_mismatch_count": 0,
+ "cert_vertex_range": [
+  3,
+  105
+ ],
+ "cert_P_nonempty": true,
+ "cert_Q_nonempty": true,
+ "fooling_margin_min_max": [
+  1,
+  7
+ ],
+ "automaton_on_cert_mismatches": 0,
+ "automaton_random_tests": 3000,
+ "automaton_exhaustive_tests": 9723,
+ "automaton_mismatches": 0,
+ "automaton_mismatch_examples": [],
+ "seconds": 104.1
+}
+

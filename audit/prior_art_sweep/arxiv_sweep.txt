@@ -1,0 +1,16 @@
+##    0  all:"Roman domination" AND all:automaton
+##    0  all:"Roman domination" AND all:"min-plus"
+##    0  all:"Roman domination" AND all:"path algebra"
+##    0  all:"Roman domination" AND all:tropical
+##    0  all:"Roman domination" AND all:"transfer matrix"
+##    8  abs:"[k]-Roman"
+    2511.05674v4 | On $\{k\}$-Roman graphs: complexity of recognition and the case of split graphs
+    2603.25191v3 | Further results on \([k]\)-Roman domination on cylindrical grids \(C_m \Box P_n\)
+    2406.11688v1 | Independent [k]-Roman Domination on Graphs
+    2603.02831v2 | $[k]$-Roman domination on cylindrical grids $C_m \Box P_n$
+    2604.12029v2 | Upper bounds for double Roman domination and $[k]$-Roman domination of cylindrical graphs $C_m \Box 
+    2203.02992v2 | Locally checkable problems parameterized by clique-width
+    2612.39457v1 | Simple Quotients and Spanning-Tree Enumeration in [k]-Roman Domination of Toroidal Grids
+    2611.30988v1 | Roman-Type Domination on Bisplit Graphs: Hardness and Inapproximability
+##    0  all:"min-plus" AND all:automaton AND all:"minimal dimension"
+##    0  all:"weighted automaton" AND all:domination AND all:tree

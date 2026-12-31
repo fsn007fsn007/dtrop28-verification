@@ -1,0 +1,26 @@
+{
+ "max_V_at": [
+  [
+   11,
+   15
+  ]
+ ],
+ "gamma_range": [
+  8,
+  355
+ ],
+ "margin_hist": {
+  "1": 199,
+  "2": 85,
+  "3": 39,
+  "4": 36,
+  "5": 14,
+  "6": 2,
+  "7": 3
+ },
+ "stress_tests": 600,
+ "stress_mismatches": 0,
+ "examples": [],
+ "seconds": 28.6
+}
+

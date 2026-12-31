@@ -1,0 +1,72 @@
+'DTrop28.ArmPeriodicity.stepArmDP_shift' depends on axioms: [propext, Quot.sound]
+'DTrop28.ArmPeriodicity.armDP_5_eq_2_add_8' does not depend on any axioms
+'DTrop28.ArmPeriodicity.armDP_period3' depends on axioms: [propext, Quot.sound]
+'DTrop28.ArmPeriodicity.armCost_period3' depends on axioms: [propext, Quot.sound]
+'DTrop28.ArmPeriodicity.arm_periodicity_unconditional' depends on axioms: [propext, Quot.sound]
+'DTrop28.ArmPeriodicity.armCost_zero_eq_one' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.supplyMin_mono' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.phi_one_eq_phi_four' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.kind0_h_mono' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.kind0_h_mono_le8' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.kind0_sum_ge' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.p_saturation_ge_25' depends on axioms: [propext, Quot.sound]
+'DTrop28.ColumnReduction.q_saturation_ge_25' depends on axioms: [propext, Quot.sound]
+'DTrop28.Data28.cert28_margins_pos' does not depend on any axioms
+'DTrop28.Data28.init28_size' does not depend on any axioms
+'DTrop28.Data28.fin28_size' does not depend on any axioms
+'DTrop28.Data28.base12_size' does not depend on any axioms
+'DTrop28.Data28.nmat28_shape' depends on axioms: [propext]
+'DTrop28.Data28.cert28_shape' depends on axioms: [propext]
+'DTrop28.LowerBound28.cert28_margins_pos_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.LowerBound28.d_trop_7_ge_28_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.LowerBound28.d_trop_7_ge_28_Int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MainTheorem.cert28_nonempty' does not depend on any axioms
+'DTrop28.MainTheorem.d_trop_7_eq_28_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MainTheorem.d_trop_7_eq_28_Int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.add_zero' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.add_right_neg' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.add_left_comm' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.add_le_add_right' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.add_le_add' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.le_of_add_le_add_left' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.add_le_add_left_iff' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.not_lt_of_le' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.le_of_lt' does not depend on any axioms
+'DTrop28.MinPlus.LinearOrderedAddCommGroup.lt_irrefl' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.le_refl' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.le_trans' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.le_antisymm' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.le_total' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.le_top' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.min_le_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_le_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.le_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_eq_left_or_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_eq_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_eq_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.add_assoc' depends on axioms: [propext]
+'DTrop28.MinPlus.WithTop.add_comm' depends on axioms: [propext]
+'DTrop28.MinPlus.WithTop.top_add' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.add_top' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.add_le_add_left' does not depend on any axioms
+'DTrop28.MinPlus.WithTop.add_le_add_right' depends on axioms: [propext]
+'DTrop28.MinPlus.WithTop.add_le_add' depends on axioms: [propext]
+'DTrop28.MinPlus.WithTop.add_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.min_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.finMin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.le_finMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.finMin_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.finMin_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.finMin_add_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.finMin_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.WithTop.coe_of_add_eq_coe' does not depend on any axioms
+'DTrop28.MinPlus.MinPlusAutomaton.runVec_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.MinPlusAutomaton.dot_runVec_eq_runBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.MinPlusAutomaton.eval_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.MinPlus.card_le_of_injective' depends on axioms: [propext, Quot.sound]
+'DTrop28.MinPlus.fooling_set_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DTrop28.UpperBound28.FiniteClosureCert.run_mem' does not depend on any axioms
+'DTrop28.UpperBound28.FiniteClosureCert.eval_mem' does not depend on any axioms
+'DTrop28.UpperBound28.bfs_closure_implies_exact_eval' depends on axioms: [propext, Classical.choice, Quot.sound]

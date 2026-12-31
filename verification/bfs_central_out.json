@@ -1,0 +1,17 @@
+{
+  "n_combos": 812,
+  "states": 9899,
+  "maxdepth": 38,
+  "transitions": 8037988,
+  "diff_fail": 0,
+  "det_fail": 0,
+  "inv_fail": 0,
+  "spurious16": 0,
+  "vhatmax": 136,
+  "minb0max": 7,
+  "minT_range": [0, 8],
+  "theta_range": [153, 159],
+  "sat_checks": 435556,
+  "sat_fail": 0,
+  "runtime_s": 15.8406
+}

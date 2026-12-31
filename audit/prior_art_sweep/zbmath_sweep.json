@@ -1,0 +1,1642 @@
+{
+ "service": "zbMATH Open API v1 (api.zbmath.org)",
+ "date_utc": "2026-12-31T07:04:39",
+ "queries": [
+  {
+   "query": "\"[k]-Roman domination\"",
+   "total": 18,
+   "results": [
+    {
+     "zbl": "1179.05081",
+     "year": "2009",
+     "title": "Upper bounds on the \\(k\\)-domination number and the \\(k\\)-Roman domination number",
+     "authors": [
+      "Hansberg, Adriana",
+      "Volkmann, Lutz"
+     ],
+     "source": "Discrete Appl. Math. 157, No. 7, 1634-1639 (2009)."
+    },
+    {
+     "zbl": "1532.05129",
+     "year": "2023",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "1511.05180",
+     "year": "2022",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "arXiv:2603.02831",
+     "year": "2026",
+     "title": "$[k]$-Roman domination on cylindrical grids $C_m \\Box P_n$",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Žerovnik"
+     ],
+     "source": "Preprint, arXiv:2603.02831 [math.CO] (2026)"
+    },
+    {
+     "zbl": "arXiv:2603.25191",
+     "year": "2026",
+     "title": "Further results on \\([k]\\)-Roman domination on cylindrical grids \\(C_m \\Box P_n\\)",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Žerovnik"
+     ],
+     "source": "Preprint, arXiv:2603.25191 [math.CO] (2026)"
+    },
+    {
+     "zbl": "arXiv:2612.39457",
+     "year": "2026",
+     "title": "Simple Quotients and Spanning-Tree Enumeration in [k]-Roman Domination of Toroidal Grids",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Zerovnik"
+     ],
+     "source": "Preprint, arXiv:2612.39457 [math.CO] (2026)"
+    },
+    {
+     "zbl": "arXiv:2604.12029",
+     "year": "2026",
+     "title": "Upper bounds for double Roman domination and $[k]$-Roman domination of cylindrical graphs $C_m \\Box P_n$",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Žerovnik"
+     ],
+     "source": "Preprint, arXiv:2604.12029 [math.CO] (2026)"
+    },
+    {
+     "zbl": "1516.05157",
+     "year": "2023",
+     "title": "New results on quadruple Roman domination in graphs",
+     "authors": [
+      "Amjadi, J.",
+      "Khalili, N."
+     ],
+     "source": "Discrete Math. Algorithms Appl. 15, No. 2, Article ID 2250078, 11 p. (2023)."
+    },
+    {
+     "zbl": "1580.05150",
+     "year": "2025",
+     "title": "Perfect triple Roman domination",
+     "authors": [
+      "Kor, M.",
+      "Amjadi, J.",
+      "Chellali, M.",
+      "Sheikholeslami, S. M."
+     ],
+     "source": "Discrete Appl. Math. 376, 41-49 (2025)."
+    },
+    {
+     "zbl": "1542.05142",
+     "year": "2024",
+     "title": "Further results on the \\([k]\\)-Roman domination in graphs",
+     "authors": [
+      "Valenzuela-Tripodoro, Juan Carlos",
+      "Mateos-Camacho, Maria Antonia",
+      "Cera Lopez, Martin",
+      "Álvarez-Ruiz, Maria Pilar"
+     ],
+     "source": "Bull. Iran. Math. Soc. 50, No. 2, Paper No. 27, 16 p. (2024)."
+    },
+    {
+     "zbl": "1486.05293",
+     "year": "2022",
+     "title": "A new approach on locally checkable problems",
+     "authors": [
+      "Bonomo-Braberman, Flavia",
+      "Gonzalez, Carolina Lucía"
+     ],
+     "source": "Discrete Appl. Math. 314, 53-80 (2022)."
+    },
+    {
+     "zbl": "1484.05157",
+     "year": "2021",
+     "title": "Complexity of signed total \\(k\\)-Roman domination problem in graphs",
+     "authors": [
+      "Kosari, Saeed",
+      "Rao, Yongsheng",
+      "Shao, Zehui",
+      "Amjadi, Jafar",
+      "Khoeilar, Rana"
+     ],
+     "source": "AIMS Math. 6, No. 1, 952-961 (2021)."
+    },
+    {
+     "zbl": "1580.05151",
+     "year": "2025",
+     "title": "Independent \\([k]\\)-Roman domination on graphs",
+     "authors": [
+      "Luiz, Atilio G.",
+      "Silva Vieira, Francisco Anderson"
+     ],
+     "source": "Discuss. Math., Graph Theory 45, No. 4, 1249-1272 (2025)."
+    },
+    {
+     "zbl": null,
+     "year": "2022",
+     "title": "Locally checkable problems parameterized by clique-width",
+     "authors": [
+      "Baghirova, Narmina",
+      "Gonzalez, Carolina Lucía",
+      "Ries, Bernard",
+      "Schindl, David"
+     ],
+     "source": "Bae, Sang Won (ed.) et al., 33rd international symposium on algorithms and computation (ISAAC 2022), Seoul, Korea, December 19--21, 2022. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik. LIPIcs -- Leibniz Int. Proc. Inform. 248, Article 31, 20 p. (2022)"
+    },
+    {
+     "zbl": null,
+     "year": "2026",
+     "title": "Perfect \\([k]\\)-Roman domination: complexity and algorithms",
+     "authors": [
+      "Banerjee, Sumanta",
+      "Maniya, Paras Vinubhai",
+      "Pradhan, Dinabandhu"
+     ],
+     "source": "Discrete Appl. Math. 395, 93-121 (2026)"
+    },
+    {
+     "zbl": "arXiv:2511.05674",
+     "year": "2026",
+     "title": "On $\\{k\\}$-Roman graphs: complexity of recognition and the case of split graphs",
+     "authors": [
+      "Kenny Bešter Štorgel",
+      "Nina Chiarelli",
+      "Lara Fernández",
+      "J. Pascal Gollin",
+      "Claire Hilaire"
+     ],
+     "source": "Preprint, arXiv:2511.05674 [math.CO] (2026)"
+    },
+    {
+     "zbl": "1531.05076",
+     "year": "2024",
+     "title": "On \\(d\\)-stable locally checkable problems parameterized by mim-width",
+     "authors": [
+      "Gonzalez, Carolina Lucía",
+      "Mann, Felix"
+     ],
+     "source": "Discrete Appl. Math. 347, 1-22 (2024)."
+    },
+    {
+     "zbl": "1199.05276",
+     "year": "2008",
+     "title": "On 3-Roman domination in graphs",
+     "authors": [
+      "Yue, Mengtian",
+      "Wang, Tongge"
+     ],
+     "source": "J. Hebei Norm. Univ., Nat. Sci. Ed. 32, No. 5, 573-576 (2008)."
+    }
+   ]
+  },
+  {
+   "query": "\"k-Roman domination\"",
+   "total": 18,
+   "results": [
+    {
+     "zbl": "1179.05081",
+     "year": "2009",
+     "title": "Upper bounds on the \\(k\\)-domination number and the \\(k\\)-Roman domination number",
+     "authors": [
+      "Hansberg, Adriana",
+      "Volkmann, Lutz"
+     ],
+     "source": "Discrete Appl. Math. 157, No. 7, 1634-1639 (2009)."
+    },
+    {
+     "zbl": "1532.05129",
+     "year": "2023",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "1511.05180",
+     "year": "2022",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "arXiv:2603.02831",
+     "year": "2026",
+     "title": "$[k]$-Roman domination on cylindrical grids $C_m \\Box P_n$",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Žerovnik"
+     ],
+     "source": "Preprint, arXiv:2603.02831 [math.CO] (2026)"
+    },
+    {
+     "zbl": "arXiv:2603.25191",
+     "year": "2026",
+     "title": "Further results on \\([k]\\)-Roman domination on cylindrical grids \\(C_m \\Box P_n\\)",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Žerovnik"
+     ],
+     "source": "Preprint, arXiv:2603.25191 [math.CO] (2026)"
+    },
+    {
+     "zbl": "arXiv:2612.39457",
+     "year": "2026",
+     "title": "Simple Quotients and Spanning-Tree Enumeration in [k]-Roman Domination of Toroidal Grids",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Zerovnik"
+     ],
+     "source": "Preprint, arXiv:2612.39457 [math.CO] (2026)"
+    },
+    {
+     "zbl": "arXiv:2604.12029",
+     "year": "2026",
+     "title": "Upper bounds for double Roman domination and $[k]$-Roman domination of cylindrical graphs $C_m \\Box P_n$",
+     "authors": [
+      "Simon Brezovnik",
+      "Janez Žerovnik"
+     ],
+     "source": "Preprint, arXiv:2604.12029 [math.CO] (2026)"
+    },
+    {
+     "zbl": "1516.05157",
+     "year": "2023",
+     "title": "New results on quadruple Roman domination in graphs",
+     "authors": [
+      "Amjadi, J.",
+      "Khalili, N."
+     ],
+     "source": "Discrete Math. Algorithms Appl. 15, No. 2, Article ID 2250078, 11 p. (2023)."
+    },
+    {
+     "zbl": "1580.05150",
+     "year": "2025",
+     "title": "Perfect triple Roman domination",
+     "authors": [
+      "Kor, M.",
+      "Amjadi, J.",
+      "Chellali, M.",
+      "Sheikholeslami, S. M."
+     ],
+     "source": "Discrete Appl. Math. 376, 41-49 (2025)."
+    },
+    {
+     "zbl": "1542.05142",
+     "year": "2024",
+     "title": "Further results on the \\([k]\\)-Roman domination in graphs",
+     "authors": [
+      "Valenzuela-Tripodoro, Juan Carlos",
+      "Mateos-Camacho, Maria Antonia",
+      "Cera Lopez, Martin",
+      "Álvarez-Ruiz, Maria Pilar"
+     ],
+     "source": "Bull. Iran. Math. Soc. 50, No. 2, Paper No. 27, 16 p. (2024)."
+    },
+    {
+     "zbl": "1486.05293",
+     "year": "2022",
+     "title": "A new approach on locally checkable problems",
+     "authors": [
+      "Bonomo-Braberman, Flavia",
+      "Gonzalez, Carolina Lucía"
+     ],
+     "source": "Discrete Appl. Math. 314, 53-80 (2022)."
+    },
+    {
+     "zbl": "1484.05157",
+     "year": "2021",
+     "title": "Complexity of signed total \\(k\\)-Roman domination problem in graphs",
+     "authors": [
+      "Kosari, Saeed",
+      "Rao, Yongsheng",
+      "Shao, Zehui",
+      "Amjadi, Jafar",
+      "Khoeilar, Rana"
+     ],
+     "source": "AIMS Math. 6, No. 1, 952-961 (2021)."
+    },
+    {
+     "zbl": "1580.05151",
+     "year": "2025",
+     "title": "Independent \\([k]\\)-Roman domination on graphs",
+     "authors": [
+      "Luiz, Atilio G.",
+      "Silva Vieira, Francisco Anderson"
+     ],
+     "source": "Discuss. Math., Graph Theory 45, No. 4, 1249-1272 (2025)."
+    },
+    {
+     "zbl": null,
+     "year": "2022",
+     "title": "Locally checkable problems parameterized by clique-width",
+     "authors": [
+      "Baghirova, Narmina",
+      "Gonzalez, Carolina Lucía",
+      "Ries, Bernard",
+      "Schindl, David"
+     ],
+     "source": "Bae, Sang Won (ed.) et al., 33rd international symposium on algorithms and computation (ISAAC 2022), Seoul, Korea, December 19--21, 2022. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik. LIPIcs -- Leibniz Int. Proc. Inform. 248, Article 31, 20 p. (2022)"
+    },
+    {
+     "zbl": null,
+     "year": "2026",
+     "title": "Perfect \\([k]\\)-Roman domination: complexity and algorithms",
+     "authors": [
+      "Banerjee, Sumanta",
+      "Maniya, Paras Vinubhai",
+      "Pradhan, Dinabandhu"
+     ],
+     "source": "Discrete Appl. Math. 395, 93-121 (2026)"
+    },
+    {
+     "zbl": "arXiv:2511.05674",
+     "year": "2026",
+     "title": "On $\\{k\\}$-Roman graphs: complexity of recognition and the case of split graphs",
+     "authors": [
+      "Kenny Bešter Štorgel",
+      "Nina Chiarelli",
+      "Lara Fernández",
+      "J. Pascal Gollin",
+      "Claire Hilaire"
+     ],
+     "source": "Preprint, arXiv:2511.05674 [math.CO] (2026)"
+    },
+    {
+     "zbl": "1531.05076",
+     "year": "2024",
+     "title": "On \\(d\\)-stable locally checkable problems parameterized by mim-width",
+     "authors": [
+      "Gonzalez, Carolina Lucía",
+      "Mann, Felix"
+     ],
+     "source": "Discrete Appl. Math. 347, 1-22 (2024)."
+    },
+    {
+     "zbl": "1199.05276",
+     "year": "2008",
+     "title": "On 3-Roman domination in graphs",
+     "authors": [
+      "Yue, Mengtian",
+      "Wang, Tongge"
+     ],
+     "source": "J. Hebei Norm. Univ., Nat. Sci. Ed. 32, No. 5, 573-576 (2008)."
+    }
+   ]
+  },
+  {
+   "query": "\"[7]-Roman\"",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "\"7-Roman domination\"",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "Roman domination & automat*",
+   "total": 9,
+   "results": [
+    {
+     "zbl": "1097.68010",
+     "year": "2006",
+     "title": "SOFSEM 2006: Theory and practice of computer science. 32nd conference on current trends in theory and practice of computer science, Měřín, Czech Republic, January 21--27, 2006. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 3831. Berlin: Springer (ISBN 3-540-31198-X/pbk). xv, 576~p. (2006)."
+    },
+    {
+     "zbl": "1369.90196",
+     "year": "2017",
+     "title": "Complexity of solving the subset sum problem with the branch-and-bound method with domination and cardinality filtering",
+     "authors": [
+      "Kolpakov, R. M.",
+      "Posypkin, M. A.",
+      "Sin, Si Tu Tant"
+     ],
+     "source": "Autom. Remote Control 78, No. 3, 463-474 (2017); translation from Avtom. Telemekh. 2017, No. 3, 96-110 (2017)."
+    },
+    {
+     "zbl": "1507.68026",
+     "year": "2021",
+     "title": "Computing and combinatorics. 27th international conference, COCOON 2021, Tainan, Taiwan, October 24--26, 2021. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 13025. Cham: Springer (ISBN 978-3-030-89542-6/pbk; 978-3-030-89543-3/ebook). xxi, 694~p. (2021)."
+    },
+    {
+     "zbl": "0921.00033",
+     "year": "1999",
+     "title": "Fundamentals of computation theory. 12th international symposium, FCT '99. Iaşi, Romania, August 30 - September 3, 1999. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 1684. Berlin: Springer. xi, 570 p. DM 118.00; öS 862.00; sFr 107.50; \\textsterling 45.50; \\$ 85.00 (1999)."
+    },
+    {
+     "zbl": "1329.68033",
+     "year": "2015",
+     "title": "32nd international symposium on theoretical aspects of computer science, STACS'15, Garching, Germany, March 4--7, 2015",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 30. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-939897-78-1). xviii, 756~p., electronic. (2015)."
+    },
+    {
+     "zbl": "1411.68018",
+     "year": "2019",
+     "title": "36th international symposium on theoretical aspects of computer science, STACS 2019, March 13--16, 2019, Berlin, Germany",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 126. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-95977-100-9). xvi, 59 articles, not consecutively paged, electronic only, open access (2019)."
+    },
+    {
+     "zbl": "1520.68007",
+     "year": "2023",
+     "title": "48th international symposium on mathematical foundations of computer science, MFCS 2023, Bordeaux, France, August 28 -- September 1, 2023",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 272. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik (ISBN 978-3-95977-292-1). xvii, 88 articles, not consecutively paged, electronic only, open access (2023)."
+    },
+    {
+     "zbl": "1342.05003",
+     "year": "2015",
+     "title": "LAGOS '15. Selected papers of the 8th Latin-American algorithms, graphs, and optimization symposium, Praia das Fontes, Beberibe, Brazil, May 11--15, 2015",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 50. Amsterdam: Elsevier. 470~p., electronic only (2015)."
+    },
+    {
+     "zbl": "1369.68008",
+     "year": "2017",
+     "title": "Theoretical computer science and discrete mathematics. First international conference, ICTCSDM 2016, Krishnankoil, India, December 19--21, 2016. Revised selected papers",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 10398. Cham: Springer (ISBN 978-3-319-64418-9/pbk; 978-3-319-64419-6/ebook). xiii, 458~p. (2017)."
+    }
+   ]
+  },
+  {
+   "query": "Roman domination & \"transfer matrix\"",
+   "total": 1,
+   "results": [
+    {
+     "zbl": "1441.05175",
+     "year": "2019",
+     "title": "The 2-domination and Roman domination numbers of grid graphs",
+     "authors": [
+      "Rao, Michaël",
+      "Talon, Alexandre"
+     ],
+     "source": "Discrete Math. Theor. Comput. Sci. 21(2019-2020), No. 1, Paper No. 9, 14 p. (2019)."
+    }
+   ]
+  },
+  {
+   "query": "Roman domination & \"min-plus\"",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "Roman domination & tropical",
+   "total": 1,
+   "results": [
+    {
+     "zbl": "1329.68033",
+     "year": "2015",
+     "title": "32nd international symposium on theoretical aspects of computer science, STACS'15, Garching, Germany, March 4--7, 2015",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 30. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-939897-78-1). xviii, 756~p., electronic. (2015)."
+    }
+   ]
+  },
+  {
+   "query": "Roman domination & caterpillar*",
+   "total": 6,
+   "results": [
+    {
+     "zbl": "1284.05201",
+     "year": "2011",
+     "title": "Weak Roman domination in graphs",
+     "authors": [
+      "Roushini Leely Pushpam, P.",
+      "Malini Mai, T. N. M."
+     ],
+     "source": "Discuss. Math., Graph Theory 31, No. 1, 115-128 (2011)."
+    },
+    {
+     "zbl": "1521.05140",
+     "year": "2023",
+     "title": "New complexity results on Roman \\(\\{2\\}\\)-domination",
+     "authors": [
+      "Fernández, Lara",
+      "Leoni, Valeria"
+     ],
+     "source": "RAIRO, Oper. Res. 57, No. 4, 1905-1912 (2023)."
+    },
+    {
+     "zbl": "1416.68006",
+     "year": "2019",
+     "title": "Combinatorial algorithms. 30th international workshop, IWOCA 2019, Pisa, Italy, July 23--25, 2019. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 11638. Cham: Springer (ISBN 978-3-030-25004-1/pbk; 978-3-030-25005-8/ebook). xix, 456~p. (2019)."
+    },
+    {
+     "zbl": "0839.00020",
+     "year": "1995",
+     "title": "Graph theory, combinatorics, algorithms and applications. Vol. 2. Proceedings of the seventh quadrennial international conference on the theory and applications of graphs, Kalamazoo, MI, USA, June 1-5, 1992",
+     "authors": [],
+     "source": "New York, NY: Wiley. xiv, 637-1268 (1995)."
+    },
+    {
+     "zbl": "1342.05003",
+     "year": "2015",
+     "title": "LAGOS '15. Selected papers of the 8th Latin-American algorithms, graphs, and optimization symposium, Praia das Fontes, Beberibe, Brazil, May 11--15, 2015",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 50. Amsterdam: Elsevier. 470~p., electronic only (2015)."
+    },
+    {
+     "zbl": "1329.05002",
+     "year": "2015",
+     "title": "Proceedings of the 8th international workshop on graph labelings (IWOGL 2014), Krishnankoil, Tamil Nadu, India, December 3--6, 2014",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 48. Amsterdam: Elsevier. 304~p., electronic only (2015)."
+    }
+   ]
+  },
+  {
+   "query": "Roman domination & \"dynamic programming\" & tree*",
+   "total": 3,
+   "results": [
+    {
+     "zbl": "1554.90364",
+     "year": "2024",
+     "title": "Solving the minimum-cost double Roman domination problem",
+     "authors": [
+      "Klobučar Barišić, Ana",
+      "Manger, Robert"
+     ],
+     "source": "CEJOR, Cent. Eur. J. Oper. Res. 32, No. 3, 793-817 (2024)."
+    },
+    {
+     "zbl": "arXiv:2610.00108",
+     "year": "2026",
+     "title": "Counting Weight-$k$ Italian Dominating Sets on Trees and Cycles",
+     "authors": [
+      "Pingping Shao",
+      "Chengye Zhao"
+     ],
+     "source": "Preprint, arXiv:2610.00108 [math.CO] (2026)"
+    },
+    {
+     "zbl": "1236.90011",
+     "year": "2010",
+     "title": "ISCO 2010. International symposium on combinatorial optimization. Papers based on the presentations at the symposium, Hammamet, Tunesia, March 24--26, 2010.",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 36. Amsterdam: Elsevier. 1326~p., electronic only (2010)."
+    }
+   ]
+  },
+  {
+   "query": "Roman domination & algorithm & tree*",
+   "total": 44,
+   "results": [
+    {
+     "zbl": "1476.05162",
+     "year": "2018",
+     "title": "Double Roman domination in trees",
+     "authors": [
+      "Zhang, Xiujun",
+      "Li, Zepeng",
+      "Jiang, Huiqin",
+      "Shao, Zehui"
+     ],
+     "source": "Inf. Process. Lett. 134, 31-34 (2018)."
+    },
+    {
+     "zbl": null,
+     "year": "2023",
+     "title": "Roman census: enumerating and counting Roman dominating functions on graph classes",
+     "authors": [
+      "Abu-Khzam, Faisal N.",
+      "Fernau, Henning",
+      "Mann, Kevin"
+     ],
+     "source": "Leroux, Jérôme (ed.) et al., 48th international symposium on mathematical foundations of computer science, MFCS 2023, Bordeaux, France, August 28 -- September 1, 2023. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik. LIPIcs -- Leibniz Int. Proc. Inform. 272, Article 6, 15 p. (2023)"
+    },
+    {
+     "zbl": "1462.05284",
+     "year": "2020",
+     "title": "Algorithmic and complexity aspects of problems related to total Roman domination for graphs",
+     "authors": [
+      "Poureidi, Abolfazl",
+      "Rad, Nader Jafari"
+     ],
+     "source": "J. Comb. Optim. 39, No. 3, 747-763 (2020)."
+    },
+    {
+     "zbl": null,
+     "year": "2026",
+     "title": "Roman census: enumerating and counting Roman dominating functions on graph classes",
+     "authors": [
+      "Abu-Khzam, Faisal N.",
+      "Fernau, Henning",
+      "Mann, Kevin"
+     ],
+     "source": "J. Comput. Syst. Sci. 162, Article ID 103834, 29 p. (2026)"
+    },
+    {
+     "zbl": "1438.05195",
+     "year": "2019",
+     "title": "On hop Roman domination in trees",
+     "authors": [
+      "Rad, Nader Jafari",
+      "Poureidi, Abolfazl"
+     ],
+     "source": "Commun. Comb. Optim. 4, No. 2, 201-208 (2019)."
+    },
+    {
+     "zbl": "1475.05137",
+     "year": "2020",
+     "title": "Algorithmic aspects of Roman domination in graphs",
+     "authors": [
+      "Padamutham, Chakradhar",
+      "Palagiri, Venkata Subba Reddy"
+     ],
+     "source": "J. Appl. Math. Comput. 64, No. 1-2, 89-102 (2020)."
+    },
+    {
+     "zbl": "1426.05136",
+     "year": "2019",
+     "title": "Trees with equal Roman \\{2\\}-domination number and independent Roman \\{2\\}-domination number",
+     "authors": [
+      "Wu, Pu",
+      "Li, Zepeng",
+      "Shao, Zehui",
+      "Sheikholeslami, Seyed Mahmoud"
+     ],
+     "source": "RAIRO, Oper. Res. 53, No. 2, 389-400 (2019)."
+    },
+    {
+     "zbl": "1485.05132",
+     "year": "2022",
+     "title": "Roman \\(\\{2\\}\\)-domination problem in graphs",
+     "authors": [
+      "Chen, Hangdi",
+      "Lu, Changhong"
+     ],
+     "source": "Discuss. Math., Graph Theory 42, No. 2, 641-660 (2022)."
+    },
+    {
+     "zbl": "1492.05120",
+     "year": "2022",
+     "title": "Algorithmic aspects of the independent 2-rainbow domination number and independent Roman \\(\\{2\\}\\)-domination number",
+     "authors": [
+      "Poureidi, Abolfazl",
+      "Rad, Nader Jafari"
+     ],
+     "source": "Discuss. Math., Graph Theory 42, No. 3, 709-726 (2022)."
+    },
+    {
+     "zbl": "1498.05212",
+     "year": "2022",
+     "title": "Computing strong Roman domination of trees and unicyclic graphs in linear time",
+     "authors": [
+      "Poureidi, Abolfazl",
+      "Aziz, Noor A'lawiah Abd",
+      "Rad, Nader Jafari",
+      "Kamarulhaili, Hailiza"
+     ],
+     "source": "Bull. Malays. Math. Sci. Soc. (2) 45, No. 5, 2509-2523 (2022)."
+    },
+    {
+     "zbl": "1468.05217",
+     "year": "2020",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "1396.05089",
+     "year": "2018",
+     "title": "The unique response Roman domination in trees",
+     "authors": [
+      "Zhao, Ning",
+      "Li, WanKai",
+      "Zhao, Taiyin",
+      "Zhang, Zhiqiang"
+     ],
+     "source": "J. Comb. Math. Comb. Comput. 105, 165-183 (2018)."
+    },
+    {
+     "zbl": "1554.90364",
+     "year": "2024",
+     "title": "Solving the minimum-cost double Roman domination problem",
+     "authors": [
+      "Klobučar Barišić, Ana",
+      "Manger, Robert"
+     ],
+     "source": "CEJOR, Cent. Eur. J. Oper. Res. 32, No. 3, 793-817 (2024)."
+    },
+    {
+     "zbl": "1482.68036",
+     "year": "2021",
+     "title": "Algorithms and discrete applied mathematics. 7th international conference, CALDAM 2021, Rupnagar, India, February 11--13, 2021. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 12601. (ISBN 978-3-030-67898-2/pbk; 978-3-030-67899-9/ebook). xviii, 514~p. (2021)."
+    },
+    {
+     "zbl": "1486.05293",
+     "year": "2022",
+     "title": "A new approach on locally checkable problems",
+     "authors": [
+      "Bonomo-Braberman, Flavia",
+      "Gonzalez, Carolina Lucía"
+     ],
+     "source": "Discrete Appl. Math. 314, 53-80 (2022)."
+    },
+    {
+     "zbl": "1524.05211",
+     "year": "2022",
+     "title": "Algorithmic aspects of total Roman \\(\\{2\\}\\)-domination in graphs",
+     "authors": [
+      "Chakradhar, P.",
+      "Venkata Subba Reddy, P."
+     ],
+     "source": "Commun. Comb. Optim. 7, No. 2, 183-192 (2022)."
+    },
+    {
+     "zbl": "1098.68004",
+     "year": "2005",
+     "title": "Graph-theoretic concepts in computer science. 31st international workshop, WG 2005, Metz, France, June 23--25, 2005. Revised selected papers.",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 3787. Berlin: Springer (ISBN 3-540-31000-2/pbk). xiv, 470~p. (2005)."
+    },
+    {
+     "zbl": "1416.68006",
+     "year": "2019",
+     "title": "Combinatorial algorithms. 30th international workshop, IWOCA 2019, Pisa, Italy, July 23--25, 2019. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 11638. Cham: Springer (ISBN 978-3-030-25004-1/pbk; 978-3-030-25005-8/ebook). xix, 456~p. (2019)."
+    },
+    {
+     "zbl": "arXiv:2609.19240",
+     "year": "2026",
+     "title": "Roman Domination on Circular-Convex, Triad-Convex Bipartite Graphs and $P_4$-Tidy Graphs",
+     "authors": [
+      "Gautam K. Das",
+      "Kamal Santra"
+     ],
+     "source": "Preprint, arXiv:2609.19240 [cs.DM] (2026)"
+    },
+    {
+     "zbl": "1278.68030",
+     "year": "2013",
+     "title": "Combinatorial algorithms. 24th international workshop, IWOCA 2013, Rouen, France, July 10--12, 2013. Revised selected papers",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 8288. Berlin: Springer (ISBN 978-3-642-45277-2/pbk). xxii, 474~p. (2013)."
+    },
+    {
+     "zbl": "1343.68013",
+     "year": "2016",
+     "title": "Graph-theoretic concepts in computer science. 41st international workshop, WG 2015, Garching, Germany, June 17--19, 2015. Revised papers",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 9224. Berlin: Springer (ISBN 978-3-662-53173-0/pbk; 978-3-662-53174-7/ebook). xiv, 514~p. (2016)."
+    },
+    {
+     "zbl": "1521.05140",
+     "year": "2023",
+     "title": "New complexity results on Roman \\(\\{2\\}\\)-domination",
+     "authors": [
+      "Fernández, Lara",
+      "Leoni, Valeria"
+     ],
+     "source": "RAIRO, Oper. Res. 57, No. 4, 1905-1912 (2023)."
+    },
+    {
+     "zbl": "1457.05079",
+     "year": "2020",
+     "title": "An algorithm to recognize weak Roman domination stable trees under vertex deletion",
+     "authors": [
+      "Mahavir, B.",
+      "Pushpam, P. Roushini Leely",
+      "Kamalam, M."
+     ],
+     "source": "Discrete Math. Algorithms Appl. 12, No. 4, Article ID 2050049, 16 p. (2020)."
+    },
+    {
+     "zbl": "1478.05102",
+     "year": "2021",
+     "title": "Algorithmic aspects of total Roman \\(\\{3\\}\\)-domination in graphs",
+     "authors": [
+      "Chakradhar, Padamutham",
+      "Venkata Subba Reddy, Palagiri"
+     ],
+     "source": "Discrete Math. Algorithms Appl. 13, No. 5, Article ID 2150063, 14 p. (2021)."
+    },
+    {
+     "zbl": "1435.68020",
+     "year": "2020",
+     "title": "Algorithms and discrete applied mathematics. 6th international conference, CALDAM 2020, Hyderabad, India, February 13--15, 2020. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 12016. Cham: Springer (ISBN 978-3-030-39218-5/pbk; 978-3-030-39219-2/ebook). xx, 490~p. (2020)."
+    },
+    {
+     "zbl": "1507.68026",
+     "year": "2021",
+     "title": "Computing and combinatorics. 27th international conference, COCOON 2021, Tainan, Taiwan, October 24--26, 2021. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 13025. Cham: Springer (ISBN 978-3-030-89542-6/pbk; 978-3-030-89543-3/ebook). xxi, 694~p. (2021)."
+    },
+    {
+     "zbl": "1329.68033",
+     "year": "2015",
+     "title": "32nd international symposium on theoretical aspects of computer science, STACS'15, Garching, Germany, March 4--7, 2015",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 30. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-939897-78-1). xviii, 756~p., electronic. (2015)."
+    },
+    {
+     "zbl": "1524.05218",
+     "year": "2023",
+     "title": "Vertex-edge Roman domination in graphs: complexity and algorithms",
+     "authors": [
+      "Kumar, Manjay",
+      "Venkata Subba Reddy, P."
+     ],
+     "source": "Commun. Comb. Optim. 8, No. 1, 23-37 (2023)."
+    },
+    {
+     "zbl": "1564.68018",
+     "year": "2025",
+     "title": "Algorithms and discrete applied mathematics. 11th international conference, CALDAM 2025, Coimbatore, India, February 13--15, 2025. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 15536. Cham: Springer (ISBN 978-3-031-83437-0/pbk; 978-3-031-83438-7/ebook). xxi, 370~p. (2025)."
+    },
+    {
+     "zbl": "1556.68012",
+     "year": "2024",
+     "title": "Combinatorial algorithms. 35th international workshop, IWOCA 2024, Ischia, Italy, July 1--3, 2024. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 14764. Cham: Springer (ISBN 978-3-031-63020-0/pbk; 978-3-031-63021-7/ebook). xxii, 538~p. (2024)."
+    },
+    {
+     "zbl": "1411.68018",
+     "year": "2019",
+     "title": "36th international symposium on theoretical aspects of computer science, STACS 2019, March 13--16, 2019, Berlin, Germany",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 126. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-95977-100-9). xvi, 59 articles, not consecutively paged, electronic only, open access (2019)."
+    },
+    {
+     "zbl": "1520.68007",
+     "year": "2023",
+     "title": "48th international symposium on mathematical foundations of computer science, MFCS 2023, Bordeaux, France, August 28 -- September 1, 2023",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 272. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik (ISBN 978-3-95977-292-1). xvii, 88 articles, not consecutively paged, electronic only, open access (2023)."
+    },
+    {
+     "zbl": "1342.05003",
+     "year": "2015",
+     "title": "LAGOS '15. Selected papers of the 8th Latin-American algorithms, graphs, and optimization symposium, Praia das Fontes, Beberibe, Brazil, May 11--15, 2015",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 50. Amsterdam: Elsevier. 470~p., electronic only (2015)."
+    },
+    {
+     "zbl": "1236.90011",
+     "year": "2010",
+     "title": "ISCO 2010. International symposium on combinatorial optimization. Papers based on the presentations at the symposium, Hammamet, Tunesia, March 24--26, 2010.",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 36. Amsterdam: Elsevier. 1326~p., electronic only (2010)."
+    },
+    {
+     "zbl": "0839.00020",
+     "year": "1995",
+     "title": "Graph theory, combinatorics, algorithms and applications. Vol. 2. Proceedings of the seventh quadrennial international conference on the theory and applications of graphs, Kalamazoo, MI, USA, June 1-5, 1992",
+     "authors": [],
+     "source": "New York, NY: Wiley. xiv, 637-1268 (1995)."
+    },
+    {
+     "zbl": "1524.05225",
+     "year": "2023",
+     "title": "Efficient algorithms for independent Roman domination on some classes of graphs",
+     "authors": [
+      "Poureidi, Abolfazl"
+     ],
+     "source": "Commun. Comb. Optim. 8, No. 1, 127-140 (2023)."
+    },
+    {
+     "zbl": "1555.68008",
+     "year": "2024",
+     "title": "19th international symposium on parameterized and exact computation (IPEC 2024), Royal Holloway, University of London, Egham, United Kingdom, September 4--6, 2024",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 321. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-95977-353-9). xvii, 35 articles, not consecutively paged, electronic only, open access (2024)."
+    },
+    {
+     "zbl": "1487.05193",
+     "year": "2022",
+     "title": "Algorithmic complexity of weakly connected Roman domination in graphs",
+     "authors": [
+      "Chakradhar, Padamutham",
+      "Venkata Subba Reddy, Palagiri",
+      "Himanshu, Khandelwal"
+     ],
+     "source": "Discrete Math. Algorithms Appl. 14, No. 3, Article ID 2150125, 14 p. (2022)."
+    },
+    {
+     "zbl": "1531.05076",
+     "year": "2024",
+     "title": "On \\(d\\)-stable locally checkable problems parameterized by mim-width",
+     "authors": [
+      "Gonzalez, Carolina Lucía",
+      "Mann, Felix"
+     ],
+     "source": "Discrete Appl. Math. 347, 1-22 (2024)."
+    },
+    {
+     "zbl": null,
+     "year": "2021",
+     "title": "Algorithmic aspects of total Roman and total double Roman domination in graphs",
+     "authors": [
+      "Padamutham, Chakradhar",
+      "Palagiri, Venkata Subba Reddy"
+     ],
+     "source": "Mudgal, Apurva (ed.) et al., Algorithms and discrete applied mathematics. 7th international conference, CALDAM 2021, Rupnagar, India, February 11--13, 2021. Proceedings. Lect. Notes Comput. Sci. 12601, 32-42 (2021)"
+    },
+    {
+     "zbl": "1271.05002",
+     "year": "2013",
+     "title": "The seventh European conference on combinatorics, graph theory and applications. Extended abstracts of EuroComb 2013, Pisa, Italy, September 9--13, 2013",
+     "authors": [],
+     "source": "Centro di Ricerca Matematica Ennio De Giorgi (CRM) Series 16. Pisa: Edizioni della Normale (ISBN 978-88-7642-474-8/pbk; 978-88-7642-475-5/ebook). xxvi, 628~p. (2013)."
+    },
+    {
+     "zbl": "1369.68008",
+     "year": "2017",
+     "title": "Theoretical computer science and discrete mathematics. First international conference, ICTCSDM 2016, Krishnankoil, India, December 19--21, 2016. Revised selected papers",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 10398. Cham: Springer (ISBN 978-3-319-64418-9/pbk; 978-3-319-64419-6/ebook). xiii, 458~p. (2017)."
+    },
+    {
+     "zbl": "1592.68010",
+     "year": "2026",
+     "title": "Algorithms and discrete applied mathematics. 12th international conference, CALDAM 2026, Dharwad, India, February 12--14, 2026. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 16445. Cham: Springer (ISBN 978-3-032-17155-9/pbk; 978-3-032-17156-6/ebook). xxii, 504~p. (2026)."
+    },
+    {
+     "zbl": "1109.05011",
+     "year": "2006",
+     "title": "Fifth Cracow conference on graph theory, USTRON '06, Ustroń, Poland, September 11--15, 2006",
+     "authors": [],
+     "source": "Electronic Notes in Discrete Mathematics 24. Amsterdam: Elsevier. 302~p., electronic only (2006)."
+    }
+   ]
+  },
+  {
+   "query": "\"triple Roman domination\" & tree*",
+   "total": 7,
+   "results": [
+    {
+     "zbl": "1462.05266",
+     "year": "2021",
+     "title": "Triple Roman domination in graphs",
+     "authors": [
+      "Ahangar, H. Abdollahzadeh",
+      "Álvarez, M. P.",
+      "Chellali, M.",
+      "Sheikholeslami, S. M.",
+      "Valenzuela-Tripodoro, J. C."
+     ],
+     "source": "Appl. Math. Comput. 391, Article ID 125444, 15 p. (2021)."
+    },
+    {
+     "zbl": "1573.05273",
+     "year": "2025",
+     "title": "More results on the outer-independent triple Roman domination number",
+     "authors": [
+      "Babaei, S.",
+      "Amjadi, J.",
+      "Chellali, M.",
+      "Sheikholeslami, S. M."
+     ],
+     "source": "Discrete Math. Algorithms Appl. 17, No. 8, Article ID 2450123, 16 p. (2025)."
+    },
+    {
+     "zbl": "1559.05147",
+     "year": "2025",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "1580.05150",
+     "year": "2025",
+     "title": "Perfect triple Roman domination",
+     "authors": [
+      "Kor, M.",
+      "Amjadi, J.",
+      "Chellali, M.",
+      "Sheikholeslami, S. M."
+     ],
+     "source": "Discrete Appl. Math. 376, 41-49 (2025)."
+    },
+    {
+     "zbl": "1549.05326",
+     "year": "2023",
+     "title": "An upper bound on triple Roman domination",
+     "authors": [
+      "Hajjari, M.",
+      "Abdollahzadeh, Ahangar Hossein",
+      "Khoeilar, R.",
+      "Shao, Z.",
+      "Sheikholeslami, S. M."
+     ],
+     "source": "Commun. Comb. Optim. 8, No. 3, 505-511 (2023)."
+    },
+    {
+     "zbl": "1564.05272",
+     "year": "2025",
+     "title": "Some results on the global triple Roman domination in graphs",
+     "authors": [
+      "Hao, Guoliang",
+      "Xie, Zhihong",
+      "Chen, Xiaodan",
+      "Sheikholeslami, Seyed Mahmoud"
+     ],
+     "source": "Discuss. Math., Graph Theory 45, No. 2, 725-754 (2025)."
+    },
+    {
+     "zbl": "1569.05285",
+     "year": "2025",
+     "title": "The triple Roman domination stability in graphs",
+     "authors": [
+      "Sheikholeslami, S. M.",
+      "Hao, Guoliang",
+      "Esmaeili, M."
+     ],
+     "source": "Acta Math. Univ. Comen., New Ser. 94, No. 3, 145-160 (2025)."
+    }
+   ]
+  },
+  {
+   "query": "\"double Roman domination\" & algorithm",
+   "total": 16,
+   "results": [
+    {
+     "zbl": "1476.05162",
+     "year": "2018",
+     "title": "Double Roman domination in trees",
+     "authors": [
+      "Zhang, Xiujun",
+      "Li, Zepeng",
+      "Jiang, Huiqin",
+      "Shao, Zehui"
+     ],
+     "source": "Inf. Process. Lett. 134, 31-34 (2018)."
+    },
+    {
+     "zbl": "1427.05171",
+     "year": "2018",
+     "title": "On the double Roman domination of graphs",
+     "authors": [
+      "Yue, Jun",
+      "Wei, Meiqin",
+      "Li, Min",
+      "Liu, Guodong"
+     ],
+     "source": "Appl. Math. Comput. 338, 669-675 (2018)."
+    },
+    {
+     "zbl": "1453.05093",
+     "year": "2020",
+     "title": "On algorithmic complexity of double Roman domination",
+     "authors": [
+      "Poureidi, Abolfazl",
+      "Jafari Rad, Nader"
+     ],
+     "source": "Discrete Appl. Math. 285, 539-551 (2020)."
+    },
+    {
+     "zbl": "1434.05105",
+     "year": "2020",
+     "title": "Algorithmic results on double Roman domination in graphs",
+     "authors": [
+      "Banerjee, Sumanta",
+      "Henning, Michael A.",
+      "Pradhan, D."
+     ],
+     "source": "J. Comb. Optim. 39, No. 1, 90-114 (2020)."
+    },
+    {
+     "zbl": "1501.90050",
+     "year": "2022",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "1554.90364",
+     "year": "2024",
+     "title": "Solving the minimum-cost double Roman domination problem",
+     "authors": [
+      "Klobučar Barišić, Ana",
+      "Manger, Robert"
+     ],
+     "source": "CEJOR, Cent. Eur. J. Oper. Res. 32, No. 3, 793-817 (2024)."
+    },
+    {
+     "zbl": "1549.05347",
+     "year": "2023",
+     "title": "Double Roman domination in graphs: algorithmic complexity",
+     "authors": [
+      "Poureidi, Abolfazl"
+     ],
+     "source": "Commun. Comb. Optim. 8, No. 3, 491-503 (2023)."
+    },
+    {
+     "zbl": "1468.05217",
+     "year": "2020",
+     "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+     "authors": [
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+      "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+     ],
+     "source": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+    },
+    {
+     "zbl": "1514.05125",
+     "year": "2023",
+     "title": "The restrained double Roman domination in graphs",
+     "authors": [
+      "Xi, Changqing",
+      "Yue, Jun"
+     ],
+     "source": "Bull. Malays. Math. Sci. Soc. (2) 46, No. 1, Paper No. 6, 13 p. (2023)."
+    },
+    {
+     "zbl": "1482.68036",
+     "year": "2021",
+     "title": "Algorithms and discrete applied mathematics. 7th international conference, CALDAM 2021, Rupnagar, India, February 11--13, 2021. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 12601. (ISBN 978-3-030-67898-2/pbk; 978-3-030-67899-9/ebook). xviii, 514~p. (2021)."
+    },
+    {
+     "zbl": "arXiv:1908.00784",
+     "year": "2019",
+     "title": "Independent Double Roman Domination on Block Graphs",
+     "authors": [
+      "Decheng Wei",
+      "Changhong Lu"
+     ],
+     "source": "Preprint, arXiv:1908.00784 [math.CO] (2019)"
+    },
+    {
+     "zbl": "1571.05215",
+     "year": "2025",
+     "title": "Meta-heuristic algorithms for quasi total double Roman domination problem",
+     "authors": [
+      "Karnati, Charan",
+      "Raju M., Alfred",
+      "Reddy, Palagiri Venkata Subba"
+     ],
+     "source": "RAIRO, Theor. Inform. Appl. 59, Paper No. 6, 22 p. (2025)."
+    },
+    {
+     "zbl": "1535.68226",
+     "year": "2022",
+     "title": "Algorithm and hardness results in double Roman domination of graphs",
+     "authors": [
+      "Poureidi, Abolfazl"
+     ],
+     "source": "Theor. Comput. Sci. 911, 70-79 (2022)."
+    },
+    {
+     "zbl": "1564.05281",
+     "year": "2024",
+     "title": "The \\(k\\)-th Roman domination problem is polynomial on interval graphs",
+     "authors": [
+      "Li, Peng"
+     ],
+     "source": "J. Comb. Optim. 48, No. 3, Paper No. 17, 14 p. (2024)."
+    },
+    {
+     "zbl": "1433.05249",
+     "year": "2020",
+     "title": "A linear algorithm for double Roman domination of proper interval graphs",
+     "authors": [
+      "Poureidi, Abolfazl"
+     ],
+     "source": "Discrete Math. Algorithms Appl. 12, No. 1, Article ID 2050011, 10 p. (2020)."
+    },
+    {
+     "zbl": null,
+     "year": "2021",
+     "title": "Algorithmic aspects of total Roman and total double Roman domination in graphs",
+     "authors": [
+      "Padamutham, Chakradhar",
+      "Palagiri, Venkata Subba Reddy"
+     ],
+     "source": "Mudgal, Apurva (ed.) et al., Algorithms and discrete applied mathematics. 7th international conference, CALDAM 2021, Rupnagar, India, February 11--13, 2021. Proceedings. Lect. Notes Comput. Sci. 12601, 32-42 (2021)"
+    }
+   ]
+  },
+  {
+   "query": "domination & \"weighted automat*\"",
+   "total": 6,
+   "results": [
+    {
+     "zbl": "1591.68093",
+     "year": "2023",
+     "title": "The big-o problem for max-plus automata is decidable (PSPACE-complete)",
+     "authors": [
+      "Daviaud, Laure",
+      "Purser, David"
+     ],
+     "source": "Sobocinski, Pawel (ed.) et al., Proceedings of the 2023 38th annual ACM/IEEE symposium on logic in computer science, LICS 2023, Boston, MA, USA, June 26--29, 2023. Boston, MA: IEEE Press. 13 p. (2023)."
+    },
+    {
+     "zbl": "1591.68094",
+     "year": "2025",
+     "title": "The big-O problem for max-plus automata is decidable (PSPACE-complete)",
+     "authors": [
+      "Daviaud, Laure",
+      "Purser, David",
+      "Tcheng, Marie"
+     ],
+     "source": "Log. Methods Comput. Sci. 21, No. 3, Paper No. 3, 35 p. (2025)."
+    },
+    {
+     "zbl": "1423.68036",
+     "year": "2019",
+     "title": "44th international symposium on mathematical foundations of computer science, MFCS 2019, Aachen, Germany, August 26--30, 2019. Proceedings",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 138. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik (ISBN 978-3-95977-117-7). xvi, 83 articles, not consecutively paged, electronic only, open access (2019)."
+    },
+    {
+     "zbl": "1078.68001",
+     "year": "2005",
+     "title": "Automata, languages and programming. 32nd international colloquium, ICALP 2005, Lisbon, Portugal, July 11--15, 2005. Proceedings.",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 3580. Berlin: Springer (ISBN 3-540-27580-0/pbk). xxv, 1477~p. (2005)."
+    },
+    {
+     "zbl": "1468.68011",
+     "year": "2021",
+     "title": "46th international symposium on mathematical foundations of computer science, MFCS 2021, August 23--27, 2021, Tallinn, Estonia",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 202. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik (ISBN 978-3-95977-201-3). xvi, 90 articles, not consecutively paged, electronic only, open access (2021)."
+    },
+    {
+     "zbl": "1341.68123",
+     "year": "2016",
+     "title": "Approximate comparison of functions computed by distance automata",
+     "authors": [
+      "Colcombet, Thomas",
+      "Daviaud, Laure"
+     ],
+     "source": "Theory Comput. Syst. 58, No. 4, 579-613 (2016)."
+    }
+   ]
+  },
+  {
+   "query": "domination & \"min-plus\" & automat*",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "domination & tropical & automat*",
+   "total": 4,
+   "results": [
+    {
+     "zbl": "1354.68186",
+     "year": "2013",
+     "title": "Approximate comparison of distance automata",
+     "authors": [
+      "Colcombet, Thomas",
+      "Daviaud, Laure"
+     ],
+     "source": "Portier, Natacha (ed.) et al., 30th international symposium on theoretical aspects of computer science, STACS' 13, Kiel, Germany, February 27 -- March 2, 2013. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-939897-50-7). LIPIcs -- Leibniz International Proceedings in Informatics 20, 574-585 (2013)."
+    },
+    {
+     "zbl": "1341.68123",
+     "year": "2016",
+     "title": "Approximate comparison of functions computed by distance automata",
+     "authors": [
+      "Colcombet, Thomas",
+      "Daviaud, Laure"
+     ],
+     "source": "Theory Comput. Syst. 58, No. 4, 579-613 (2016)."
+    },
+    {
+     "zbl": "1329.68033",
+     "year": "2015",
+     "title": "32nd international symposium on theoretical aspects of computer science, STACS'15, Garching, Germany, March 4--7, 2015",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 30. Wadern: Schloss Dagstuhl -- Leibniz Zentrum für Informatik (ISBN 978-3-939897-78-1). xviii, 756~p., electronic. (2015)."
+    },
+    {
+     "zbl": "1564.68011",
+     "year": "2025",
+     "title": "42nd international symposium on theoretical aspects of computer science, STACS 2025, Jena, Germany, March 4--7, 2025",
+     "authors": [],
+     "source": "LIPIcs -- Leibniz International Proceedings in Informatics 327. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik (ISBN 978-3-95977-365-2). 76 articles, not consecutively paged, electronic only, open access (2025)."
+    }
+   ]
+  },
+  {
+   "query": "\"min-plus automat*\" & dimension",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "\"weighted automat*\" & \"minimal\" & \"state\" & tropical",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "\"tropical rank\" & Hankel",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "\"Barvinok rank\"",
+   "total": 10,
+   "results": [
+    {
+     "zbl": "1095.15001",
+     "year": "2005",
+     "title": "On the rank of a tropical matrix",
+     "authors": [
+      "Develin, Mike",
+      "Santos, Francisco",
+      "Sturmfels, Bernd"
+     ],
+     "source": "Goodman, Jacob Eli (ed.) et al., Combinatorial and computational geometry. Cambridge: Cambridge University Press (ISBN 0-521-84862-8/hbk). Mathematical Sciences Research Institute Publications 52, 213-242 (2005)."
+    },
+    {
+     "zbl": "1095.52006",
+     "year": "2006",
+     "title": "Tropical secant varieties of linear spaces",
+     "authors": [
+      "Develin, Mike"
+     ],
+     "source": "Discrete Comput. Geom. 35, No. 1, 117-129 (2006)."
+    },
+    {
+     "zbl": "1069.52014",
+     "year": "2005",
+     "title": "The moduli space of \\(n\\) tropically collinear points in \\(\\mathbb R^d\\)",
+     "authors": [
+      "Develin, Mike"
+     ],
+     "source": "Collect. Math. 56, No. 1, 1-19 (2005)."
+    },
+    {
+     "zbl": "1070.15001",
+     "year": "2005",
+     "title": "Column ranks and their preservers over nonnegative real matrices.",
+     "authors": [
+      "Beasley, Leroy B.",
+      "Song, Seok-Zun",
+      "Kang, Kyung-Tae",
+      "Sarma, B. K."
+     ],
+     "source": "Linear Algebra Appl. 399, 3-16 (2005)."
+    },
+    {
+     "zbl": "1264.14077",
+     "year": "2010",
+     "title": "The topology of the space of matrices of Barvinok rank two",
+     "authors": [
+      "Hultman, Axel",
+      "Jonsson, Jakob"
+     ],
+     "source": "Beitr. Algebra Geom. 51, No. 2, 373-390 (2010)."
+    },
+    {
+     "zbl": "1316.15030",
+     "year": "2015",
+     "title": "The ultimate rank of tropical matrices",
+     "authors": [
+      "Guillon, Pierre",
+      "Izhakian, Zur",
+      "Mairesse, Jean",
+      "Merlet, Glenn"
+     ],
+     "source": "J. Algebra 437, 222-248 (2015)."
+    },
+    {
+     "zbl": "1278.15004",
+     "year": "2014",
+     "title": "Mixed subdivisions and ranks of tropical matrices",
+     "authors": [
+      "Shitov, Yaroslav"
+     ],
+     "source": "Proc. Am. Math. Soc. 142, No. 1, 15-19 (2014)."
+    },
+    {
+     "zbl": "1257.15002",
+     "year": "2012",
+     "title": "On tropical matrices of small factor rank",
+     "authors": [
+      "Shitov, Yaroslav"
+     ],
+     "source": "Linear Algebra Appl. 437, No. 11, 2727-2732 (2012)."
+    },
+    {
+     "zbl": "1311.05118",
+     "year": "2015",
+     "title": "Mixtures of star trees and deficiency graphs",
+     "authors": [
+      "Shitov, Yaroslav"
+     ],
+     "source": "Eur. J. Comb. 44, Part A, 140-143 (2015)."
+    },
+    {
+     "zbl": "1561.15024",
+     "year": "2025",
+     "title": "A novel methodology for determining row and column ranks of tropical matrices",
+     "authors": [
+      "Boopathy, Amutha",
+      "Ramachandran, Perumal"
+     ],
+     "source": "Appl. Math. E-Notes 25, 31-44 (2025)."
+    }
+   ]
+  },
+  {
+   "query": "\"fooling set\" & tropical",
+   "total": 1,
+   "results": [
+    {
+     "zbl": "1286.68209",
+     "year": "2013",
+     "title": "On the complexity of Boolean matrix ranks",
+     "authors": [
+      "Shitov, Yaroslav"
+     ],
+     "source": "Linear Algebra Appl. 439, No. 8, 2500-2502 (2013)."
+    }
+   ]
+  },
+  {
+   "query": "\"fooling set\" & \"weighted automat*\"",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "domination & \"Hankel matrix\"",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "\"transfer matrix\" & domination & tree*",
+   "total": 0,
+   "results": []
+  },
+  {
+   "query": "Roman domination & pathwidth",
+   "total": 2,
+   "results": [
+    {
+     "zbl": "1343.68013",
+     "year": "2016",
+     "title": "Graph-theoretic concepts in computer science. 41st international workshop, WG 2015, Garching, Germany, June 17--19, 2015. Revised papers",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 9224. Berlin: Springer (ISBN 978-3-662-53173-0/pbk; 978-3-662-53174-7/ebook). xiv, 514~p. (2016)."
+    },
+    {
+     "zbl": "1560.68009",
+     "year": "2025",
+     "title": "Graph-theoretic concepts in computer science. 50th international workshop, WG 2024, Gozd Martuljek, Slovenia, June 19--21, 2024. Revised selected papers",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 14760. Cham: Springer (ISBN 978-3-031-75408-1/pbk; 978-3-031-75409-8/ebook). xiii, 476~p. (2025)."
+    }
+   ]
+  },
+  {
+   "query": "\"Roman domination\" & \"clique-width\"",
+   "total": 8,
+   "results": [
+    {
+     "zbl": "1510.05225",
+     "year": "2022",
+     "title": "Maximal double Roman domination in graphs",
+     "authors": [
+      "Abdollahzadeh Ahangar, H.",
+      "Chellali, M.",
+      "Sheikholeslami, S. M.",
+      "Valenzuela-Tripodoro, J. C."
+     ],
+     "source": "Appl. Math. Comput. 414, Article ID 126662, 10 p. (2022)."
+    },
+    {
+     "zbl": null,
+     "year": "2024",
+     "title": "Perfect Roman domination: aspects of enumeration and parameterization",
+     "authors": [
+      "Mann, Kevin",
+      "Fernau, Henning"
+     ],
+     "source": "Rescigno, Adele Anna (ed.) et al., Combinatorial algorithms. 35th international workshop, IWOCA 2024, Ischia, Italy, July 1--3, 2024. Proceedings. Cham: Springer. Lect. Notes Comput. Sci. 14764, 354-368 (2024)"
+    },
+    {
+     "zbl": "1492.05109",
+     "year": "2022",
+     "title": "Total Roman \\(\\{2\\}\\)-dominating functions in graphs",
+     "authors": [
+      "Ahangar, H. Abdollahzadeh",
+      "Chellali, M.",
+      "Sheikholeslami, S. M.",
+      "Valenzuela-Tripodoro, J. C."
+     ],
+     "source": "Discuss. Math., Graph Theory 42, No. 3, 937-958 (2022)."
+    },
+    {
+     "zbl": "1510.05235",
+     "year": "2023",
+     "title": "Restrained condition on double Roman dominating functions",
+     "authors": [
+      "Samadi, B.",
+      "Soltankhah, N.",
+      "Abdollahzadeh Ahangar, H.",
+      "Chellali, M.",
+      "Mojdeh, D. A."
+     ],
+     "source": "Appl. Math. Comput. 438, Article ID 127554, 12 p. (2023)."
+    },
+    {
+     "zbl": "1510.05226",
+     "year": "2023",
+     "title": "On the outer independent total double Roman domination in graphs",
+     "authors": [
+      "Ahangar, H. Abdollahzadeh",
+      "Chellali, M.",
+      "Sheikholeslami, S. M.",
+      "Valenzuela-Tripodoro, J. C."
+     ],
+     "source": "Mediterr. J. Math. 20, No. 3, Paper No. 171, 17 p. (2023)."
+    },
+    {
+     "zbl": "1098.68004",
+     "year": "2005",
+     "title": "Graph-theoretic concepts in computer science. 31st international workshop, WG 2005, Metz, France, June 23--25, 2005. Revised selected papers.",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 3787. Berlin: Springer (ISBN 3-540-31000-2/pbk). xiv, 470~p. (2005)."
+    },
+    {
+     "zbl": "1482.68036",
+     "year": "2021",
+     "title": "Algorithms and discrete applied mathematics. 7th international conference, CALDAM 2021, Rupnagar, India, February 11--13, 2021. Proceedings",
+     "authors": [],
+     "source": "Lecture Notes in Computer Science 12601. (ISBN 978-3-030-67898-2/pbk; 978-3-030-67899-9/ebook). xviii, 514~p. (2021)."
+    },
+    {
+     "zbl": null,
+     "year": "2022",
+     "title": "Locally checkable problems parameterized by clique-width",
+     "authors": [
+      "Baghirova, Narmina",
+      "Gonzalez, Carolina Lucía",
+      "Ries, Bernard",
+      "Schindl, David"
+     ],
+     "source": "Bae, Sang Won (ed.) et al., 33rd international symposium on algorithms and computation (ISAAC 2022), Seoul, Korea, December 19--21, 2022. Wadern: Schloss Dagstuhl -- Leibniz-Zentrum für Informatik. LIPIcs -- Leibniz Int. Proc. Inform. 248, Article 31, 20 p. (2022)"
+    }
+   ]
+  },
+  {
+   "query": "\"spine\" & \"arm\" & tree* & domination",
+   "total": 0,
+   "results": []
+  }
+ ]
+}
